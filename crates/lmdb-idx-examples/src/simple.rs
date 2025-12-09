@@ -68,6 +68,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     db.delete(&2)?;
 
+    // none here
     let users = db.find_all_by_age(&25)?;
     println!("{} Users age == 25", users.len());
     for user in users {
