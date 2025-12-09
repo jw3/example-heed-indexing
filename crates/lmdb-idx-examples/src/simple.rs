@@ -47,7 +47,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     }
 
     let users = db.find_all_by_age(&25)?;
-    println!("{} Users aged 25", users.len());
+    println!("{} Users age == 25", users.len());
     for user in users {
         println!("\t{:?}", user);
     }
@@ -61,7 +61,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     })?;
 
     let users = db.find_all_by_age(&25)?;
-    println!("{} Users aged 25", users.len());
+    println!("{} Users age == 25", users.len());
     for user in users {
         println!("\t{:?}", user);
     }
@@ -69,7 +69,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     db.delete(&2)?;
 
     let users = db.find_all_by_age(&25)?;
-    println!("{} Users aged 25", users.len());
+    println!("{} Users age == 25", users.len());
     for user in users {
         println!("\t{:?}", user);
     }
