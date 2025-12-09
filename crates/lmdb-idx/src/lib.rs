@@ -1,9 +1,9 @@
-pub use lmdb_idx::Indexed;
+pub use lmdb_idx_derive::Indexed;
 
 #[cfg(test)]
 mod tests {
     use serde::{Deserialize, Serialize};
-    use lmdb_idx::Indexed;
+    use lmdb_idx_derive::Indexed;
 
     #[derive(Debug, Clone, Serialize, Deserialize, Indexed)]
     struct User {

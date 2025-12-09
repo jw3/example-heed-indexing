@@ -1,0 +1,15 @@
+[package]
+name = "lmdb-idx-examples"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+heed = "0.22"
+serde = { version = "1.0", features = ["derive"] }
+byteorder = "1.5"
+paste = "1.0"
+lmdb-idx = { path = "../lmdb-idx" }
+
+[[bin]]
+name = "example-simple"
+path = "src/simple.rs"
